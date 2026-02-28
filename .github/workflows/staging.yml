@@ -6,7 +6,8 @@ on:
       - main
 
 env:
-  IMAGE_NAME: ${{ vars.DOCKER_USERNAME }}/front-session16     
+  IMAGE_NAME: ${{ vars.DOCKER_USERNAME }}/front-session16
+  VITE_API_URL: https://api.session16.lebondeveloppeur.net     
 
 jobs:
     test:
