@@ -67,7 +67,7 @@ jobs:
              - name: Run Snyk Vulnerability Scan
                run: snyk monitor --all-projects --org=DevOpsLebondeveloppeur                    
     build-and-push:
-        needs: grype-scan
+        needs: [grype-scan, snyk-code-security-scan-job]
         runs-on: ubuntu-latest
         steps:
             - name: Checkout code
